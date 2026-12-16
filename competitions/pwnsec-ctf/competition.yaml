@@ -1,0 +1,38 @@
+schema_version: '1.0'
+id: pwnsec-ctf
+name: PwnSec
+country: JO
+organizer:
+  name: PwnSec
+  website: null
+website: https://pwnsec.ctf.ae/
+description: PwnSec is a capture-the-flag competition organised by PwnSec. The archive contains 3 edition(s), from 2024 to 2026.
+metadata:
+  established_year: 2024
+  recurring: true
+  formats:
+  - jeopardy
+status: active
+verification: verified
+references:
+- title: CTFtime competition page
+  url: https://ctftime.org/ctf/1150/
+  type: third_party_archive
+  accessed: '2026-12-05'
+- title: CTFtime event 2454
+  url: https://ctftime.org/event/2454/
+  type: third_party_archive
+  accessed: '2026-12-05'
+- title: CTFtime event 2906
+  url: https://ctftime.org/event/2906/
+  type: third_party_archive
+  accessed: '2026-12-05'
+- title: CTFtime event 3159
+  url: https://ctftime.org/event/3159/
+  type: third_party_archive
+  accessed: '2026-12-05'
+- title: Archive directory
+  url: https://github.com/sajjadium/ctf-archives/tree/main/ctfs/PwnSec
+  type: third_party_archive
+  accessed: '2026-12-05'
+notes: Country manually reviewed and corrected.

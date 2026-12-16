@@ -1,0 +1,24 @@
+schema_version: '1.0'
+id: 0xv01d-ctf-2026-v2
+competition_id: 0xv01d-ctf
+year: 2026
+name: 0xV01D 2026 V2
+status: completed
+verification: verified
+dates:
+  start: '2026-08-15'
+  end: '2026-08-16'
+statistics:
+  participant_count: 45
+  challenge_count: null
+references:
+- title: CTFtime event 3387
+  url: https://ctftime.org/event/3387/
+  type: third_party_archive
+  accessed: '2026-12-05'
+- title: Archive directory
+  url: https://github.com/sajjadium/ctf-archives/tree/main/ctfs/0xV01D/2026-V2
+  type: third_party_archive
+  accessed: '2026-12-05'
+challenge_materials_imported: true
+notes: null

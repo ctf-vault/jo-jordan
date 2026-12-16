@@ -1,0 +1,38 @@
+schema_version: '1.0'
+id: deadsec-ctf
+name: DeadSec
+country: JO
+organizer:
+  name: DeadSec
+  website: null
+website: https://www.deadsec.xyz/
+description: DeadSec is a capture-the-flag competition organised by DeadSec. The archive contains 3 edition(s), from 2023 to 2025.
+metadata:
+  established_year: 2023
+  recurring: true
+  formats:
+  - jeopardy
+status: active
+verification: verified
+references:
+- title: CTFtime competition page
+  url: https://ctftime.org/ctf/268/
+  type: third_party_archive
+  accessed: '2026-12-05'
+- title: CTFtime event 1962
+  url: https://ctftime.org/event/1962/
+  type: third_party_archive
+  accessed: '2026-12-05'
+- title: CTFtime event 2353
+  url: https://ctftime.org/event/2353/
+  type: third_party_archive
+  accessed: '2026-12-05'
+- title: CTFtime event 2631
+  url: https://ctftime.org/event/2631/
+  type: third_party_archive
+  accessed: '2026-12-05'
+- title: Archive directory
+  url: https://github.com/sajjadium/ctf-archives/tree/main/ctfs/DeadSec
+  type: third_party_archive
+  accessed: '2026-12-05'
+notes: Country inferred from the countries of the teams organising the CTFtime events.

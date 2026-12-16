@@ -1,0 +1,24 @@
+schema_version: '1.0'
+id: qnqsec-ctf-2025
+competition_id: qnqsec-ctf
+year: 2025
+name: QnQSec 2025
+status: completed
+verification: verified
+dates:
+  start: '2025-10-16'
+  end: '2025-10-19'
+statistics:
+  participant_count: 179
+  challenge_count: null
+references:
+- title: CTFtime event 2826
+  url: https://ctftime.org/event/2826/
+  type: third_party_archive
+  accessed: '2026-12-05'
+- title: Archive directory
+  url: https://github.com/sajjadium/ctf-archives/tree/main/ctfs/QnQSec/2025
+  type: third_party_archive
+  accessed: '2026-12-05'
+challenge_materials_imported: true
+notes: null

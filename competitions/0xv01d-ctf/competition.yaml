@@ -1,0 +1,34 @@
+schema_version: '1.0'
+id: 0xv01d-ctf
+name: 0xV01D
+country: JO
+organizer:
+  name: OxV01D
+  website: null
+website: https://0xv01d-ctf.xyz/
+description: 0xV01D is a capture-the-flag competition organised by OxV01D. The archive contains 2 edition(s), from 2026 to 2026.
+metadata:
+  established_year: 2026
+  recurring: true
+  formats:
+  - jeopardy
+status: active
+verification: verified
+references:
+- title: CTFtime competition page
+  url: https://ctftime.org/ctf/1587/
+  type: third_party_archive
+  accessed: '2026-12-05'
+- title: CTFtime event 3269
+  url: https://ctftime.org/event/3269/
+  type: third_party_archive
+  accessed: '2026-12-05'
+- title: CTFtime event 3387
+  url: https://ctftime.org/event/3387/
+  type: third_party_archive
+  accessed: '2026-12-05'
+- title: Archive directory
+  url: https://github.com/sajjadium/ctf-archives/tree/main/ctfs/0xV01D
+  type: third_party_archive
+  accessed: '2026-12-05'
+notes: Country inferred from the countries of the teams organising the CTFtime events.
